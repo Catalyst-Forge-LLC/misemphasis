@@ -16,4 +16,4 @@ The seven-stress demonstration is older than this skill. Rachel Rooney's *What I
 
 [Smell Check](https://smellcheck.dev) sprays unearned language. [Detangler](https://detangler.dev) combs what editing tangled. Misemphasis shows alternate readings and clearer wording.
 
-Maintained by [Catalyst Forge LLC](https://www.catalystforge.com). MIT licensed.
+Maintained by [Catalyst Forge LLC](https://catalystforge.com/tools/). MIT licensed.

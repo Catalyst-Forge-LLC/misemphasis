@@ -11,9 +11,13 @@ order: 0
 <a class="cta" href="/docs/install">Install Misemphasis</a>
 <p>A review skill for your AI agent. It writes a report and leaves your text unchanged. No wording guarantees one reading for everyone.</p>
 </div>
-<div class="pad" data-stress>
+<div class="pad" data-demo="case=work">
 <div class="sheet">
-<p class="hint">Click any word to stress it.</p>
+<div class="demo-bar">
+<label class="picker">Example <select data-pick="case"><option value="work">At work</option><option value="family">Family text</option><option value="school">Note from school</option></select></label>
+<p class="hint">Pick any word to stress it.</p>
+</div>
+<div data-show="case=work" data-stress>
 <div class="words" role="group" aria-label="I didn’t say we should cancel Friday.">
 <button type="button" aria-pressed="false" data-heard="Someone else said it.">I</button>
 <button type="button" aria-pressed="false" data-heard="I deny it was ever said.">didn’t</button>
@@ -24,6 +28,30 @@ order: 0
 <button type="button" aria-pressed="false" data-heard="Cancel a different day.">Friday.</button>
 </div>
 <p class="heard" aria-live="polite"><span>What the reader hears</span><strong data-heard-as>Postpone it. Don’t cancel it.</strong></p>
+</div>
+<div data-show="case=family" data-stress hidden>
+<div class="words" role="group" aria-label="I never said you forgot Mom’s birthday.">
+<button type="button" aria-pressed="false" data-heard="Someone else said it.">I</button>
+<button type="button" aria-pressed="false" data-heard="I deny it, completely.">never</button>
+<button type="button" aria-pressed="false" data-heard="I may have hinted at it.">said</button>
+<button type="button" aria-pressed="true" data-heard="Somebody forgot. I didn’t say who.">you</button>
+<button type="button" aria-pressed="false" data-heard="You remembered. You just did nothing.">forgot</button>
+<button type="button" aria-pressed="false" data-heard="You forgot someone else’s.">Mom’s</button>
+<button type="button" aria-pressed="false" data-heard="You forgot something else of hers.">birthday.</button>
+</div>
+<p class="heard" aria-live="polite"><span>What the reader hears</span><strong data-heard-as>Somebody forgot. I didn’t say who.</strong></p>
+</div>
+<div data-show="case=school" data-stress hidden>
+<div class="words" role="group" aria-label="We asked parents to bring one dish.">
+<button type="button" aria-pressed="false" data-heard="Nobody else asked you to.">We</button>
+<button type="button" aria-pressed="false" data-heard="It was a request, not a rule.">asked</button>
+<button type="button" aria-pressed="false" data-heard="Not the kids, and not the teachers.">parents</button>
+<button type="button" aria-pressed="false" data-heard="Carry it in. Don’t have it delivered.">to bring</button>
+<button type="button" aria-pressed="true" data-heard="One is plenty. Please not three.">one</button>
+<button type="button" aria-pressed="false" data-heard="Food. We have enough napkins.">dish.</button>
+</div>
+<p class="heard" aria-live="polite"><span>What the reader hears</span><strong data-heard-as>One is plenty. Please not three.</strong></p>
+</div>
 </div>
 </div>
 </section>
@@ -91,6 +119,7 @@ There is no apply skill. Pick the candidate wording that expresses your intent. 
 
 Misemphasis checks stress and scope only. An *it* with two possible owners, or a phrase that could modify either of two words, is a different ambiguity. [Smell Check](https://smellcheck.dev) catches those as a sense collision, and it also reviews register. [Detangler](https://detangler.dev) reviews structure. Grammar and tone stay out.
 
-Built by [Catalyst Forge LLC](https://www.catalystforge.com). MIT.
+Built by [Catalyst Forge LLC](https://catalystforge.com/tools/). MIT.
 
+<script src="/demo.js" defer></script>
 <script src="/stress.js" defer></script>
