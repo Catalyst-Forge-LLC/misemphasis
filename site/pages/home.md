@@ -4,8 +4,31 @@ description: "A reader can stress a different word from the one you intended. Mi
 order: 0
 ---
 
-<section class="value-hero" aria-label="Misemphasis overview"><div class="value-intro"><div class="value-headline"><p class="value-kind">Reading and meaning review skill for your AI agent</p><h1 class="hero-phrased"><span class="hero-phrase">Catch the other meaning</span> <span class="hero-phrase">in your sentence.</span></h1></div><div class="value-pitch"><p class="value-lede">A reader can stress a different word from the one you intended. Misemphasis shows plausible alternate readings and clearer wording for each, so you can choose the meaning before sending the text.</p><div class="cta-row"><a class="cta cta-primary" href="/docs/install">Install Misemphasis</a><a class="cta cta-secondary" href="#two-readings">Compare the two exact rewrites</a></div><p class="value-limit">Your agent writes report.md and leaves the source unchanged. No wording guarantees one reading for everyone.</p></div></div>
-<figure class="value-proof worked-example" id="two-readings" tabindex="-1">
+<section class="stage" aria-label="Misemphasis overview">
+<div class="pitch">
+<h1>Catch the other meaning in your sentence.</h1>
+<p class="lede">A reader can stress a different word from the one you intended. Misemphasis shows plausible alternate readings and clearer wording for each, so you can choose the meaning before sending the text.</p>
+<a class="cta" href="/docs/install">Install Misemphasis</a>
+<p>A review skill for your AI agent. It writes a report and leaves your text unchanged. No wording guarantees one reading for everyone.</p>
+</div>
+<div class="pad" data-stress>
+<div class="sheet">
+<p class="hint">Click any word to stress it.</p>
+<div class="words" role="group" aria-label="I didn’t say we should cancel Friday.">
+<button type="button" aria-pressed="false" data-heard="Someone else said it.">I</button>
+<button type="button" aria-pressed="false" data-heard="I deny it was ever said.">didn’t</button>
+<button type="button" aria-pressed="false" data-heard="I hinted, but never said it out loud.">say</button>
+<button type="button" aria-pressed="false" data-heard="They should cancel. Not us.">we</button>
+<button type="button" aria-pressed="false" data-heard="It was an option, not a requirement.">should</button>
+<button type="button" aria-pressed="true" data-heard="Postpone it. Don’t cancel it.">cancel</button>
+<button type="button" aria-pressed="false" data-heard="Cancel a different day.">Friday.</button>
+</div>
+<p class="heard" aria-live="polite"><span>What the reader hears</span><strong data-heard-as>Postpone it. Don’t cancel it.</strong></p>
+</div>
+</div>
+</section>
+
+<figure class="worked-example" id="two-readings" tabindex="-1">
 <figcaption>Choose which promise you mean before sending the sentence</figcaption>
 <p class="example-context">Illustrative report excerpt. Both readings fit the original words; the author supplies the intended meaning.</p>
 <section class="example-step" aria-labelledby="example-step-1">
@@ -22,7 +45,7 @@ order: 0
 </section>
 <p class="value-note">The report gives you the alternatives. You choose and apply the sentence that matches your intent; review does not edit the original.</p>
 <p class="example-links"><a href="/docs/sample-report">See more readings in the sample report</a></p>
-</figure></section>
+</figure>
 
 ## One sentence, seven readings
 
@@ -69,3 +92,5 @@ There is no apply skill. Pick the candidate wording that expresses your intent. 
 Misemphasis checks stress and scope only. An *it* with two possible owners, or a phrase that could modify either of two words, is a different ambiguity. [Smell Check](https://smellcheck.dev) catches those as a sense collision, and it also reviews register. [Detangler](https://detangler.dev) reviews structure. Grammar and tone stay out.
 
 Built by [Catalyst Forge LLC](https://www.catalystforge.com). MIT.
+
+<script src="/stress.js" defer></script>
